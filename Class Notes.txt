@@ -1,0 +1,180 @@
+1. Html is a web dovelopment programming used to create static website;Example you tube , cricbuzz and kl rep
+2.the structure of html programm
+1.Html Programm is collection different tags
+2.every tag must maintain open and closed tag
+
+Ex:
+<html>…..open tag
+</html>…this is the closed tag
+——————————————————————————
+<html>
+
+</html>
+———————————————————
+Struct of html program:
+
+<!Doctype>
+<html>
+<title>
+</title>
+<body>
+————————————
+—————————————
+———————————————
+</body>
+</html>
+—————————————————
+Various tags used in web development or web design
+——————————————————
+Heading tags
+<h1></h1>
+<h2></h2>
+<h3></h3>
+<h4></h4>
+<h5></h5>
+<h6></h6>
+<h1> Full stack web development</h1>
+<h3>Sub heading</h3>
+———————————————————
+My name is rohan I am from cse
+<p>My name is jayaram I am from cse </p>
+<br>….break tag or self ended tag
+<hr>
+———————————————————————
+Example)
+
+
+
+Write an html program to display an employee table with the
+Following details
+Emptied
+Empname
+Empsalary
+Empimage
+Edit
+Delete
+
+
+<table>.......</table>
+<tr>.......</tr>...table rows
+<th>......</th>......table headings
+<td>......</td>....table data
+------------------------------------------
+image tag:
+
+After creating the folder,place the image into the folder.
+Sir has given the image in telegram and we have to download the photo and place in the folder.
+
+kindly check the name of th image.
+
+
+<img src="name of the image along with extension" alt="not found",width=50px,height=50px>
+
+<img src="image.whp"alt="not found",width=50px,height=50px>
+--------------------------------------------------------------------------------------
+https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css
+--------------------------------------------------------------------------------------
+
+
+
+
+
+What is CSS?
+
+CSS stands for Cascading Style Sheet.
+It is used to beautify the HTML pages.
+
+In how many ways can we Apply CSS to an HTML document?
+1.inline CSS
+2.Internal CSS
+3.External CSS
+
+And for every type allows us to apply various ways to arrange elements in the web page.
+
+1.css to tag
+2.css to ID
+3.css to class
+------------------------------------------------------------------------------------------
+List:
+
+
+what is the purpose of abbr tag in html?
+
+Abbr stands for abbreviation tag:
+
+
+Syntax:
+<abbr></abbr>
+
+example:
+
+    <h3 style="background-color: beige;text-align: center;">Example for abbr tag</h3>
+    <p><abbr title="Hypertext markup language">HTML</abbr></p>
+    <p><abbr title="Cascading style sheet">CSS</abbr></p> <br>
+    <p><abbr title="JavaScript">JS</abbr></p>
+------------------------------------------------------------------------------------------
+strike tag is used to strike something:   syntax===  <s>         </s>
+------------------------------------------------------------------------------------------
+FORMS IN HTML:
+FORMS USED TO CREATE LOGIN AND REGISTRATION PAGES ETC....
+
+<form>
+
+<label>Enter your name</label>
+<input type="text">
+<label>Enter your password</label>
+<input type="password">
+
+<button>Click me</button>
+
+</form>
+__________________________________________________________________________
+
+ <form>
+        <fieldset>
+            <legend>Login Details</legend>
+        <label>Enter Username: </label>
+        <input type="text" name="username" placeholder="Enter your username"><br><br>
+        <label>Enter Email: </label>
+        <input type="email" name="email" placeholder="Enter your email"><br><br>
+        <label>Enter first name: </label>
+        <input type="text" name="first\\\\\\\\\\\\\\\_name" placeholder="Enter your first name"><br><br>
+        <label>Enter last name: </label>
+        <input type="text" name="last\\\\\\\\\\\\\\\_name" placeholder="Enter your last name"><br><br>
+        <label>Enter phone number: </label>
+        <input type="tel" name="phone" placeholder="Enter your phone number"><br><br>
+        <label>Enter date of birth: </label>
+        <input type="date" name="dob"><br><br>
+        <label>Enter Password: </label>
+        <input type="password" name="password" placeholder="Enter your password"><br><br>
+        <input type="submit" value="Login">
+        <input type="reset" value="Reset">
+
+        </fieldset>
+    </form>
+-------------------------------------------------------------------------------------
+Flex and Grid in CSS:
+
+Flex is a CSS layout used to place the HTML elements in Flexible positions in web page.
+Ex:place html element in left and right or place html elements on top of the webpage or the bottom of the web page.
+
+Properties:
+
+1)display:flex;
+2)flex-direction:left,right,reverse-right and reverse-left
+3)justify-content:space around,space between,center.
+4)flex-wrap:np wrap,wrap.reverse wrap
+-------------------------------------------------------------------------------------
+
+Grid is a layout used to arrange html element in a proper position by using the flex.
+
+Properties:
+Grid-template-rows(10,80,10)
+Grid-template-columns(50,70,50)
+Gridrow
+Gridcolumn
+-------------------------------------------------------------------------------------
+
+GIT: Global Information Tracker.
+
+It is a distributed version control system,GITHUB is a software used to store,retrive,process and exchange information.
